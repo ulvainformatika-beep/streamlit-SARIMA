@@ -1,0 +1,49 @@
+﻿program_studi,periode,prediksi_jumlah_pendaftar,metode
+Agribisnis,Juni 2026,8,SARIMA per prodi
+Agribisnis,Juli 2026,7,SARIMA per prodi
+Agribisnis,Agustus 2026,7,SARIMA per prodi
+DKV,Juni 2026,4,SARIMA per prodi
+DKV,Juli 2026,3,SARIMA per prodi
+DKV,Agustus 2026,3,SARIMA per prodi
+Gizi,Juni 2026,11,SARIMA per prodi
+Gizi,Juli 2026,11,SARIMA per prodi
+Gizi,Agustus 2026,11,SARIMA per prodi
+Hukum Bisnis,Juni 2026,6,SARIMA per prodi
+Hukum Bisnis,Juli 2026,5,SARIMA per prodi
+Hukum Bisnis,Agustus 2026,5,SARIMA per prodi
+Informatika,Juni 2026,8,SARIMA per prodi
+Informatika,Juli 2026,9,SARIMA per prodi
+Informatika,Agustus 2026,8,SARIMA per prodi
+Kewirausahaan,Juni 2026,4,SARIMA per prodi
+Kewirausahaan,Juli 2026,5,SARIMA per prodi
+Kewirausahaan,Agustus 2026,5,SARIMA per prodi
+Manajemen Ritel,Juni 2026,6,SARIMA per prodi
+Manajemen Ritel,Juli 2026,7,SARIMA per prodi
+Manajemen Ritel,Agustus 2026,7,SARIMA per prodi
+PBI,Juni 2026,8,SARIMA per prodi
+PBI,Juli 2026,6,SARIMA per prodi
+PBI,Agustus 2026,6,SARIMA per prodi
+PG-PAUD,Juni 2026,177,SARIMA per prodi
+PG-PAUD,Juli 2026,175,SARIMA per prodi
+PG-PAUD,Agustus 2026,213,SARIMA per prodi
+PGSD,Juni 2026,253,SARIMA per prodi
+PGSD,Juli 2026,247,SARIMA per prodi
+PGSD,Agustus 2026,250,SARIMA per prodi
+Pendidikan Fisika,Juni 2026,4,SARIMA per prodi
+Pendidikan Fisika,Juli 2026,4,SARIMA per prodi
+Pendidikan Fisika,Agustus 2026,5,SARIMA per prodi
+Pendidikan Khusus,Juni 2026,5,SARIMA per prodi
+Pendidikan Khusus,Juli 2026,7,SARIMA per prodi
+Pendidikan Khusus,Agustus 2026,9,SARIMA per prodi
+Pendidikan Matematika,Juni 2026,7,SARIMA per prodi
+Pendidikan Matematika,Juli 2026,6,SARIMA per prodi
+Pendidikan Matematika,Agustus 2026,6,SARIMA per prodi
+Sistem Informasi,Juni 2026,5,SARIMA per prodi
+Sistem Informasi,Juli 2026,6,SARIMA per prodi
+Sistem Informasi,Agustus 2026,8,SARIMA per prodi
+Teknik Industri,Juni 2026,5,SARIMA per prodi
+Teknik Industri,Juli 2026,11,SARIMA per prodi
+Teknik Industri,Agustus 2026,8,SARIMA per prodi
+Teknik Sipil,Juni 2026,6,SARIMA per prodi
+Teknik Sipil,Juli 2026,7,SARIMA per prodi
+Teknik Sipil,Agustus 2026,7,SARIMA per prodi
